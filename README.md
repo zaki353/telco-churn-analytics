@@ -1,6 +1,6 @@
 # Customer Churn Analytics Dashboard
 
-![cover](assets/churn_overview.png)
+![cover](assets/01_Overview_kpi.png)
 
 ## 🎯 Project Overview
 
