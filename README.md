@@ -60,4 +60,4 @@ streamlit run dashboard/app.py
 ## 📌 Author
 
 **[Nama Kamu]**  
-LinkedIn: [ungu.in/LinkedInZaki]
+LinkedIn: [https://ungu.in/LinkedInZaki]
