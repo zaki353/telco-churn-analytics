@@ -1,0 +1,49 @@
+feature,importance
+num__avg_charge_per_service,0.12539070512426467
+num__TotalCharges,0.0934921939710822
+num__total_charge_per_month,0.08750412468285161
+num__tenure,0.08697865832997216
+num__MonthlyCharges,0.08407631081474493
+cat__Contract_Month-to-month,0.06516177644559389
+cat__Contract_Two year,0.03035470085277887
+cat__InternetService_Fiber optic,0.02788088041691547
+cat__PaymentMethod_Electronic check,0.02437797912100761
+cat__tenure_group_25+ Months,0.02108102681678394
+num__num_services,0.019134123808798698
+cat__tenure_group_0-6 Months,0.016021634398539254
+cat__PaperlessBilling_Yes,0.014158508385513502
+cat__gender_Male,0.013225260997490601
+cat__gender_Female,0.013106462865319841
+cat__PaperlessBilling_No,0.012888032144478798
+num__SeniorCitizen,0.01223648545460211
+cat__Contract_One year,0.011939563922457836
+num__has_internet,0.010947079700482129
+cat__InternetService_No,0.010453346250766752
+cat__Partner_Yes,0.010292240567564134
+cat__OnlineSecurity_Yes,0.010245918960360666
+cat__Partner_No,0.010238002761783006
+cat__OnlineSecurity_No,0.01021776640963992
+cat__PaymentMethod_Bank transfer (automatic),0.01011510391314875
+cat__TechSupport_Yes,0.010035493668617747
+cat__TechSupport_No,0.009837165142226899
+cat__PaymentMethod_Credit card (automatic),0.009627173666944268
+cat__OnlineBackup_Yes,0.008950377424419086
+cat__OnlineBackup_No,0.008696708082091421
+cat__Dependents_Yes,0.008613936392909407
+cat__Dependents_No,0.008536273631383184
+cat__PaymentMethod_Mailed check,0.008439494821209733
+cat__MultipleLines_Yes,0.008238153584518059
+cat__DeviceProtection_No,0.008220339068743868
+cat__MultipleLines_No,0.008018461247460728
+cat__StreamingMovies_Yes,0.00784537236571089
+cat__StreamingMovies_No,0.007808167972426622
+cat__StreamingTV_No,0.007583073906493448
+cat__DeviceProtection_Yes,0.007444841824286779
+cat__StreamingTV_Yes,0.007209266025311958
+cat__InternetService_DSL,0.006992793357865111
+num__has_partner_dependents,0.006846066251111236
+cat__tenure_group_13-24 Months,0.005586912038919432
+cat__tenure_group_7-12 Months,0.005035912855132136
+cat__PhoneService_Yes,0.0032902219166489697
+cat__PhoneService_No,0.0030826389844713256
+num__premium_services,0.0025432686541564152
